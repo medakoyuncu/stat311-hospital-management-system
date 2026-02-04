@@ -34,14 +34,12 @@ The project focuses on the design and implementation of a **Hospital Emergency M
 ## Files
 - `STAT311_Hospital_Management_System_Report.pdf` — Project report (ER diagram, schema design, sample queries)
 - `hospitalemergency.sql` — SQL script to create and populate the database
-- `hospital_queries.py` — Python script (PyMySQL) to run example queries
+- `database_queries.py` — Python script (PyMySQL) to run example queries
  
 ## How to Set Up (MySQL)
-1. Create the database:
-   ```sql
-   CREATE DATABASE hospitalemergency;
-   mysql -u root -p hospitalemergency < hospitalemergency.sql
-   python hospital_queries.py
+CREATE DATABASE hospitalemergency;
+mysql -u root -p hospitalemergency < hospitalemergency.sql
+python database_queries.py
 
 ## Notes
 This repository is intended for academic and portfolio purposes and demonstrates practical application of database design, SQL querying, and database–Python integration.
